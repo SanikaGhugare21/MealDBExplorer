@@ -1,0 +1,121 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #ff6f61;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.controls {
+  margin: 20px;
+  text-align: center;
+}
+
+.controls input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.controls button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff6f61;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background-color: #e65a50;
+}
+
+#categoryContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px auto;
+}
+
+.category {
+  border: 1px solid #ddd;
+  margin: 10px;
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: white;
+  transition: transform 0.2s;
+}
+
+.category:hover {
+  transform: scale(1.05);
+}
+
+#mealContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+}
+
+.meal, .meal-detail {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: white;
+  margin: 10px;
+  padding: 15px;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.meal img, .meal-detail img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.meal-detail {
+  max-width: 600px;
+  padding: 20px;
+}
+
+.meal-detail button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff6f61;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .controls input {
+    width: 70%;
+    margin-bottom: 10px;
+  }
+
+  #mealContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .category {
+    width: 45%;
+  }
+}
+ 
